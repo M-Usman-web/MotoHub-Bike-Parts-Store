@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "959168044595",
+    "project_id": "motohub-8a1e1",
+    "storage_bucket": "motohub-8a1e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959168044595:android:abd008c60abdf7b5ec0d46",
+        "android_client_info": {
+          "package_name": "com.example.motohub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "959168044595-nmm209r78nf1qbp8d6bf6oiub99eggbm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.motohub",
+            "certificate_hash": "9c63dc2420109980c43d22be414ec3aba72f8840"
+          }
+        },
+        {
+          "client_id": "959168044595-e6u70gdh40hds893fm7gul0tg0vm5sfe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyVzb6mUtsfqr0mdxplOXXkKhzu0XD5hg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "959168044595-e6u70gdh40hds893fm7gul0tg0vm5sfe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
